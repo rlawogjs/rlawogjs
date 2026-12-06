@@ -6,7 +6,7 @@
 
 | | |
 |:--|:--|
-| 🎓 **School** | 한국외국어대학교 컴퓨터공학부 |
+| 🎓 **School** | Hankuk University of Foreign Studies (HUFS), Dept. of Computer Science & Engineering |
 | 🤖 **Interest** | AI Agents · LLM · Self-hosting |
 | ✍️ **Blog** | [rlawogjs.github.io](https://rlawogjs.github.io) |
 | 📮 **Mail** | [rlawogjs0428@naver.com](mailto:rlawogjs0428@naver.com) |
