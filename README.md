@@ -13,9 +13,9 @@
 
 ### 🔭 What I'm Doing
 
-- 🌏 **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** 한국어 지원 기여 — [#2785](https://github.com/HKUDS/DeepTutor/pull/2785) merged
-- 🖥️ 개인 홈서버에 Claude Code 기반 에이전트 시스템 구축
-- 🧠 초소형 LLM 직접 학습해 보기
+- 🌏 **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Contributing Korean language support · [#2785](https://github.com/HKUDS/DeepTutor/pull/2785) merged
+- 🖥️ Building a Claude Code–based agent system on my home server
+- 🧠 Training a tiny LLM from scratch
 
 ### 🧰 Tech
 
