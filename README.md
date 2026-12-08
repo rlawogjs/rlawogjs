@@ -20,11 +20,11 @@
 ### 🧰 Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,html,css,react&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,c&perline=6" />
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&perline=6" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux&perline=6" />
 </p>
 
 ### 📊 Stats
